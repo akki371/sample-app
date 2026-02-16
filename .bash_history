@@ -210,3 +210,183 @@ git init
 git status
 git remote -c
 git remote -v
+git add .
+git branch
+git status
+git commit -m "Initial CF multi-stage CI/CD setup"
+git status
+git remote add origin https://github.com/akshayadane/cf-devops-project.git
+git remote -v
+git remote remove origin
+git remote -v
+git@github.com:akshayadane/cf-devops-project.git
+git branch
+git remote add origin git@github.com:akshayadane/cf-devops-project.git
+git remote -v
+git push -u origin main
+git status
+git push -u origin main
+git push origin main
+git remote remove origin
+git remote add origin git@github.com:akki371/cf-devops-project.git
+git remote -v
+git push -u origin
+git push --set-upstream origin main
+git push -u origin main
+git status
+ls -al
+ls
+rm -rf main.py requirements.txt cloudbuild.yaml cloudbuild_prod.yaml 
+ls
+vi main.py
+vi requirements.txt
+vi cloudbuild.yaml
+vi cloudbuild_prod.yaml
+git status
+git add main.py requirements.txt cloudbuild.yaml cloudbuild_prod.yaml 
+git status
+git add main.py 
+git status
+vi main.py 
+git status
+vi requirements.txt 
+vi cloudbuild.yaml 
+vi cloudbuild_prod.yaml 
+git status
+git add main.py requirements.txt cloudbuild.yaml cloudbuild_prod.yaml 
+git status
+git commit -m "new commit for cf deployment"
+git status
+git push -u origin main
+pip install git-filter-repo
+cd /path/to/your/cf-devops-project
+ls
+git filter-repo --path .ssh/id_ed25519 --invert-paths --force
+cd .ssh
+ls
+rm -rf id_ed25519
+cd -
+ls
+# .gitignore
+.ssh/
+ls -al
+vi .gitignore
+ls
+ll
+git push --force origin main
+git status
+eval "$(ssh-agent -s)"
+git remote -v
+cd .ssh
+ls
+cat id_ed25519.pub 
+ls
+rm -rf id_ed25519.pub 
+cd ..
+ls
+ssh-keygen -t ed25519 -C "user@example.com"
+ls
+cd .ssh
+ls
+cat id_ed25519.pub 
+vi id_ed25519.pub 
+cd ..
+ls
+git push -u origin main
+git remote remove origin
+git remote add origin git@github.com:akki371/cf-devops-project.git
+git remote -v
+git config
+git config --global user.name "user"
+git config --global user.email "user@example.com"
+git config
+git config --global
+git push origin main
+git pull origin main
+ls
+git status
+git push origin main
+git remote remove origin
+git remote add origin git@github.com:akki371/cloud-run-ci-project.git
+git push -u origin main
+git remote remove origin
+git remote add origin git@github.com:akki371/cf-devops-project.git
+git push -u origin main
+gcloud services enable cloudfunctions.googleapis.com cloudbuild.googleapis.com
+ls
+vi main.py 
+git status
+git add main.py 
+git status
+git commit -m "main.py file changes done"
+git push origin main
+ls
+vi cloudbuild.yaml 
+vi cloudbuild_prod.yaml 
+git status
+git add cloudbuild.yaml 
+git add cloudbuild_prod.yaml 
+git status
+git commit -m "cloudbuild yaml files have been modified"
+git push origin main
+cat cloudbuild.yaml 
+cat cloudbuild_prod.yaml 
+vi cloudbuild_prod.yaml 
+cat cloudbuild_prod.yaml 
+rm -rf cloudbuild_prod.yaml 
+vi cloudbuild_prod.yaml
+cat cloudbuild_prod.yaml 
+git status
+git add cloudbuild_prod.yaml 
+git commit -m "cloudbuild_prod.yaml file modified"
+git push origin main
+ls
+vi cloudbuild.yaml 
+cat cloudbuild.
+cat cloudbuild.yaml 
+vi cloudbuild.yaml 
+git add cloudbuild.yaml 
+git status
+git commit -m "cloudbuild.yaml file modified"
+git push origin main
+cat cloudbuild_prod.yaml 
+vi cloudbuild.yaml 
+git add cloudbuild.yaml 
+git commit -m 
+git commit -m "new"
+git push origin main
+vi cloudbuild_prod.yaml 
+git add cloudbuild_prod.yaml 
+git commit -m "new one"
+git push origin main
+ls
+cat app.py 
+cat main.py 
+ls
+gcloud auth login
+gcloud config set project temporal-parser-478606-d2
+gcloud container clusters create gitops-cluster   --zone us-central1-a   --num-nodes 2
+ls
+kubectl get nodes
+gcloud auth login
+gcloud config set project temporal-parser-478606-d2
+gcloud container clusters create gitops-cluster   --zone us-central1-a   --num-nodes 2
+kubectl get nodes
+gcloud container clusters get-credentials gitops-cluster --zone us-central1-a
+kubectl create namespace argocd
+kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+kubectl get pods -n argocd
+kubectl port-forward svc/argocd-server -n argocd 8080:443
+kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d
+mkdir sample-app
+ls
+cd sample-app/
+touch deployment.yaml service.yaml kustomization.yaml
+ls
+vi deployment.yaml 
+vi service.yaml 
+git status
+git add .
+git status
+cd ..
+git status

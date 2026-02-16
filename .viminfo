@@ -12,9 +12,11 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1767777038,,"wq"
+|2,0,1771221248,,"wq"
 :q!
-|2,0,1767768682,,"q!"
+|2,0,1771221235,,"q!"
+:q
+|2,0,1771221085,,"q"
 :WQ
 |2,0,1763465876,,"WQ"
 
@@ -32,244 +34,267 @@
 |3,1,36,0,1,0,1763466792,"k"
 
 # File marks:
-'0  26  23  ~/cloudbuild_prod.yaml
-|4,48,26,23,1767777038,"~/cloudbuild_prod.yaml"
-'1  1  226  ~/cloudbuild_prod.yaml
-|4,49,1,226,1767776898,"~/cloudbuild_prod.yaml"
-'2  10  46  ~/cloudbuild_prod.yaml
-|4,50,10,46,1767776898,"~/cloudbuild_prod.yaml"
-'3  54  78  ~/cloudbuild.yaml
-|4,51,54,78,1767776717,"~/cloudbuild.yaml"
-'4  1  226  ~/cloudbuild_prod.yaml
-|4,52,1,226,1767768682,"~/cloudbuild_prod.yaml"
-'5  10  46  ~/cloudbuild_prod.yaml
-|4,53,10,46,1767768682,"~/cloudbuild_prod.yaml"
-'6  1  1853  ~/cloudbuild.yaml
-|4,54,1,1853,1767703526,"~/cloudbuild.yaml"
-'7  60  6  ~/cloudbuild.yaml
-|4,55,60,6,1767703526,"~/cloudbuild.yaml"
-'8  2  60  ~/requirements.txt
-|4,56,2,60,1767703407,"~/requirements.txt"
-'9  13  67  ~/main.py
-|4,57,13,67,1767703278,"~/main.py"
+'0  11  21  ~/sample-app/service.yaml
+|4,48,11,21,1771221248,"~/sample-app/service.yaml"
+'1  21  67  ~/sample-app/service.yaml
+|4,49,21,67,1771221235,"~/sample-app/service.yaml"
+'2  11  67  ~/sample-app/service.yaml
+|4,50,11,67,1771221235,"~/sample-app/service.yaml"
+'3  18  35  ~/sample-app/deployment.yaml
+|4,51,18,35,1771221114,"~/sample-app/deployment.yaml"
+'4  35  133  ~/sample-app/deployment.yaml
+|4,52,35,133,1771221091,"~/sample-app/deployment.yaml"
+'5  18  133  ~/sample-app/deployment.yaml
+|4,53,18,133,1771221091,"~/sample-app/deployment.yaml"
+'6  1  0  ~/sample-app/deployment.yaml
+|4,54,1,0,1771219610,"~/sample-app/deployment.yaml"
+'7  1  0  ~/sample-app/deployment.yaml
+|4,55,1,0,1771219610,"~/sample-app/deployment.yaml"
+'8  1  0  ~/sample-app/deployment.yaml
+|4,56,1,0,1771219610,"~/sample-app/deployment.yaml"
+'9  1  0  ~/sample-app/deployment.yaml
+|4,57,1,0,1771219610,"~/sample-app/deployment.yaml"
 
 # Jumplist (newest first):
--'  26  23  ~/cloudbuild_prod.yaml
-|4,39,26,23,1767777038,"~/cloudbuild_prod.yaml"
--'  1  226  ~/cloudbuild_prod.yaml
-|4,39,1,226,1767776954,"~/cloudbuild_prod.yaml"
--'  10  46  ~/cloudbuild_prod.yaml
-|4,39,10,46,1767776898,"~/cloudbuild_prod.yaml"
--'  54  78  ~/cloudbuild.yaml
-|4,39,54,78,1767776717,"~/cloudbuild.yaml"
--'  54  78  ~/cloudbuild.yaml
-|4,39,54,78,1767776717,"~/cloudbuild.yaml"
--'  54  78  ~/cloudbuild.yaml
-|4,39,54,78,1767776717,"~/cloudbuild.yaml"
--'  54  78  ~/cloudbuild.yaml
-|4,39,54,78,1767776717,"~/cloudbuild.yaml"
--'  1  1853  ~/cloudbuild.yaml
-|4,39,1,1853,1767776587,"~/cloudbuild.yaml"
--'  1  1853  ~/cloudbuild.yaml
-|4,39,1,1853,1767776587,"~/cloudbuild.yaml"
--'  1  1853  ~/cloudbuild.yaml
-|4,39,1,1853,1767776587,"~/cloudbuild.yaml"
--'  1  1853  ~/cloudbuild.yaml
-|4,39,1,1853,1767776587,"~/cloudbuild.yaml"
--'  10  46  ~/cloudbuild_prod.yaml
-|4,39,10,46,1767768682,"~/cloudbuild_prod.yaml"
--'  10  46  ~/cloudbuild_prod.yaml
-|4,39,10,46,1767768682,"~/cloudbuild_prod.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  60  6  ~/cloudbuild.yaml
-|4,39,60,6,1767703526,"~/cloudbuild.yaml"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  2  60  ~/requirements.txt
-|4,39,2,60,1767703407,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  1  4  ~/requirements.txt
-|4,39,1,4,1767703384,"~/requirements.txt"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
--'  13  67  ~/main.py
-|4,39,13,67,1767703278,"~/main.py"
+-'  11  21  ~/sample-app/service.yaml
+|4,39,11,21,1771221248,"~/sample-app/service.yaml"
+-'  1  0  ~/sample-app/service.yaml
+|4,39,1,0,1771221237,"~/sample-app/service.yaml"
+-'  21  67  ~/sample-app/service.yaml
+|4,39,21,67,1771221235,"~/sample-app/service.yaml"
+-'  11  67  ~/sample-app/service.yaml
+|4,39,11,67,1771221235,"~/sample-app/service.yaml"
+-'  1  0  ~/sample-app/service.yaml
+|4,39,1,0,1771221227,"~/sample-app/service.yaml"
+-'  18  35  ~/sample-app/deployment.yaml
+|4,39,18,35,1771221114,"~/sample-app/deployment.yaml"
+-'  18  35  ~/sample-app/deployment.yaml
+|4,39,18,35,1771221114,"~/sample-app/deployment.yaml"
+-'  18  35  ~/sample-app/deployment.yaml
+|4,39,18,35,1771221114,"~/sample-app/deployment.yaml"
+-'  18  35  ~/sample-app/deployment.yaml
+|4,39,18,35,1771221114,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221094,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221094,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221094,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221094,"~/sample-app/deployment.yaml"
+-'  35  133  ~/sample-app/deployment.yaml
+|4,39,35,133,1771221091,"~/sample-app/deployment.yaml"
+-'  18  133  ~/sample-app/deployment.yaml
+|4,39,18,133,1771221091,"~/sample-app/deployment.yaml"
+-'  35  133  ~/sample-app/deployment.yaml
+|4,39,35,133,1771221091,"~/sample-app/deployment.yaml"
+-'  18  133  ~/sample-app/deployment.yaml
+|4,39,18,133,1771221091,"~/sample-app/deployment.yaml"
+-'  35  133  ~/sample-app/deployment.yaml
+|4,39,35,133,1771221091,"~/sample-app/deployment.yaml"
+-'  18  133  ~/sample-app/deployment.yaml
+|4,39,18,133,1771221091,"~/sample-app/deployment.yaml"
+-'  35  133  ~/sample-app/deployment.yaml
+|4,39,35,133,1771221091,"~/sample-app/deployment.yaml"
+-'  18  133  ~/sample-app/deployment.yaml
+|4,39,18,133,1771221091,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221078,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221078,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221078,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771221078,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771219610,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771219610,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771219610,"~/sample-app/deployment.yaml"
+-'  1  0  ~/sample-app/deployment.yaml
+|4,39,1,0,1771219610,"~/sample-app/deployment.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  27  66  ~/cloudbuild_prod.yaml
+|4,39,27,66,1767944169,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  34  0  ~/cloudbuild_prod.yaml
+|4,39,34,0,1767944155,"~/cloudbuild_prod.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
+-'  43  52  ~/cloudbuild.yaml
+|4,39,43,52,1767943202,"~/cloudbuild.yaml"
 
 # History of marks within files (newest to oldest):
 
+> ~/sample-app/service.yaml
+	*	1771221241	0
+	"	11	21
+	^	11	22
+	.	11	21
+	+	21	67
+	+	11	21
+
+> ~/sample-app/deployment.yaml
+	*	1771221111	0
+	"	18	35
+	^	18	36
+	.	18	35
+	+	1	19
+	+	35	133
+	+	18	35
+
 > ~/cloudbuild_prod.yaml
-	*	1767777037	0
-	"	26	23
-	^	26	24
-	.	26	0
+	*	1767944169	0
+	"	27	66
+	^	27	67
+	.	27	67
 	+	1	445
-	+	26	0
+	+	61	0
+	+	36	534
+	+	36	496
+	+	36	543
+	+	36	24
+	+	33	29
+	+	27	67
 
 > ~/cloudbuild.yaml
-	*	1767776716	0
-	"	54	78
-	^	54	79
-	.	54	0
+	*	1767943202	0
+	"	43	52
+	^	43	53
+	.	43	52
 	+	1	1695
 	+	1	1548
 	+	1	1062
@@ -280,22 +305,41 @@
 	+	1	288
 	+	1	1858
 	+	1	1910
-	+	54	0
-
-> ~/requirements.txt
-	*	1767703406	0
-	"	2	60
-	^	2	61
-	.	2	0
-	+	1	5
-	+	2	0
+	+	113	0
+	+	54	85
+	+	59	29
+	+	43	52
 
 > ~/main.py
-	*	1767703276	0
-	"	13	67
-	^	13	68
-	.	13	67
+	*	1767935228	0
+	"	1	14
+	^	1	15
+	.	1	14
+	+	25	67
 	+	13	67
+	+	1	14
+
+> ~/.ssh/id_ed25519.pub
+	*	1767930058	0
+	"	1	10
+	.	1	0
+	+	1	0
+
+> ~/.gitignore
+	*	1767929588	0
+	"	3	0
+	^	3	0
+	.	2	5
+	+	2	5
+
+> ~/requirements.txt
+	*	1767779386	0
+	"	2	60
+	^	2	61
+	.	2	60
+	+	1	5
+	+	3	0
+	+	2	60
 
 > ~/app.py
 	*	1763697212	0
